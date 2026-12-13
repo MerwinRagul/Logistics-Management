@@ -27,22 +27,76 @@ The application provides separate workflows for customers and administrators. Cu
 
 ## Main Modules
 
+**Customer Dashboard View**
+
+<img width="1917" height="873" alt="image" src="https://github.com/user-attachments/assets/12227a18-f720-408b-aace-ae7f4c851d46" />
+
+
 - **Customer Order** — Create and manage parcel shipment orders
+
+<img width="1917" height="878" alt="Screenshot 2026-12-13 012556" src="https://github.com/user-attachments/assets/4e213a4a-ad5c-4173-a99b-03397580b9f0" />
+
+<img width="1917" height="877" alt="Screenshot 2026-12-13 012729" src="https://github.com/user-attachments/assets/8eef6dc0-190d-4849-bf2a-b0b1664195ab" />
+
+
 - **Package Details** — Store package quantity, dimensions, weight, and parcel value
+
+<img width="1917" height="888" alt="Screenshot 2026-12-13 164941" src="https://github.com/user-attachments/assets/183c76a9-3bd5-4566-83bc-6bb5aa86346c" />
+
+<img width="1917" height="881" alt="Screenshot 2026-12-13 165140" src="https://github.com/user-attachments/assets/bc942258-21dd-41e0-8cf0-26274e66cb8b" />
+
+ 
 - **Agent Master** — Maintain agent profiles, vehicle information, and availability
+
+  <img width="1917" height="913" alt="image" src="https://github.com/user-attachments/assets/fa4df234-7adc-4ab1-9c04-3c591214844b" />
+
+  <img width="1911" height="917" alt="image" src="https://github.com/user-attachments/assets/6040c174-268d-4c69-a9c3-7d4b2ca5cf2e" />
+
+
 - **Agent Access** — Manage agent access and operational details
+
+  <img width="1917" height="907" alt="image" src="https://github.com/user-attachments/assets/2dcbe3e8-2aa5-4bb8-b5a7-d4a7d4b750ed" />
+
 - **Track Your Parcel** — Search and view shipment progress using tracking information
+
+<img width="1907" height="906" alt="image" src="https://github.com/user-attachments/assets/be5f7c20-0ec0-4a88-ad68-3c86b5ddfea1" />
+
 - **Status Updating** — Update shipment progress and status timestamps
+
+- <img width="1912" height="911" alt="image" src="https://github.com/user-attachments/assets/69e3561b-1654-4996-a330-0c63c3037d08" />
+
 - **Delayed Status** — Record estimated and actual delivery dates
+
+  <img width="1912" height="908" alt="image" src="https://github.com/user-attachments/assets/29f3bc2f-3b0e-4501-a80c-9b20762a1862" />
+
 - **Cancel Order** — Manage cancelled shipments and refund calculations
+
+<img width="1917" height="915" alt="image" src="https://github.com/user-attachments/assets/2915273f-2e8e-42df-8292-e7dbe3955463" />
+
 - **Order Issue** — Record delivery or shipment problems
+
+<img width="1917" height="912" alt="image" src="https://github.com/user-attachments/assets/9f198766-5d3a-4e4e-a48f-b18159e66e37" />
+
+
 - **Payment Details** — Manage invoices, payment modes, and payment status
+
+<img width="1916" height="907" alt="Screenshot 2026-12-13 165724" src="https://github.com/user-attachments/assets/1d6031c5-bb3f-4d9e-9819-529879d9b222" />
+
+<img width="1917" height="897" alt="Screenshot 2026-12-13 165819" src="https://github.com/user-attachments/assets/d3c1c7b4-8c8d-46c9-8112-65fa291d1d06" />
+
+
 - **Agent Leave Application** — Submit and review agent leave requests
+
+<img width="1917" height="911" alt="image" src="https://github.com/user-attachments/assets/286be7eb-ccbe-455e-bb06-baee54a53230" />
+
 - **Kilo Metre (KM)** — Store distance and rate details for pricing
 
 ## Dashboards and Reports
 
 The application includes customer-facing views and administrator reports for:
+
+<img width="1900" height="912" alt="Screenshot 2026-12-13 182700" src="https://github.com/user-attachments/assets/0e08236d-6ca7-4769-9ee0-26c65fc6cb74" />
+
 
 - All customer orders
 - Personal order details
